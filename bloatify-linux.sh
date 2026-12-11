@@ -73,7 +73,7 @@ while [ $# -gt 0 ]; do
 		echo "Usage:"
 		echo "  $(basename $0) [options]"
 		echo "Options:"
-		cat $0 | sed -n 's/^\s*\(-\w\)|\(--\w\+\))\s\+#\s\+\(.*\)$/\t\1, \2\t\3/p'
+		cat $0 | sed -n 's/^\s*\(-\w\)\s*|\s*\(--\w\+\))\s\+#\s\+\(.*\)$/\t\1, \2\t\3/p'
 		exit 0
 		;;
 	*)
